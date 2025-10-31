@@ -77,27 +77,42 @@ main.escuro {
 #meus-hobbies.escuro,
 #contato.escuro {
     background-color: #18314e; /* Fundo escuro */
-    color: #2f4253; /* Texto claro */
+    color: #ffffff; /* Texto claro */
 }
   
 #titulo-sobre-mim {
     font-size: 26px;
     margin-bottom: 16px;
     border-bottom: 2px solid #0057B8; /* Azul Vibrante para a borda */
+    width: 95%; 
+}
+
+.eu{
+    border-radius: 20%;
 }
   
 .texto-sobre-mim {
-    font-size: 15px;
+    font-size: 24px;
     width: 50%;
 }
 
   
-#meus-hobbies {
+#meus-hobbies.escuro {
     background-color: #18314e; /* Azul Marinho Escuro sólido para destacar a seção */
     width: 80%;
     margin: 0 auto;
     padding: 30px;
-    color: #A2B2C1; /* Cinza Claro para o texto dentro da caixa */
+    color: #ffffff; /* Cinza Claro para o texto dentro da caixa */
+    border-radius: 25px;
+    box-shadow: 2px 6px 10px rgba(0, 0, 0, 0.4);
+    margin-bottom: 48px;
+}
+#meus-hobbies.claro {
+    background-color: #ffffff; /* Azul Marinho Escuro sólido para destacar a seção */
+    width: 80%;
+    margin: 0 auto;
+    padding: 30px;
+    color: #18314e /* Cinza Claro para o texto dentro da caixa */
     border-radius: 25px;
     box-shadow: 2px 6px 10px rgba(0, 0, 0, 0.4);
     margin-bottom: 48px;
@@ -119,7 +134,8 @@ ul{
 }
   
 li{
-    background-color:#102135;
+    background-color:#18314e;
+    color: #ffffff;
     padding: 8px;
     border-radius: 6px;
     font-size: 16px;
@@ -165,15 +181,21 @@ li:hover{
   text-decoration: none;
   padding: 9px;
   margin: 0 1rem;
-  border: 2px solid #f0f8ff;
+  border: 2px solid #0175da;
   border-radius: 25px;
-  color: #f0f8ff;
+  color: #0175da;
   display: inline-block;
   transition: all 0.3s ease;
 }
 
 #contato a:hover{
   background-color: #f0f8ff;
+  color: #0057B8;
+  transform: translateY(-2px);
+  transition: all 0.3s ease;
+ }
+#contato a:hover.claro{
+  background-color:#18314e;
   color: #0057B8;
   transform: translateY(-2px);
   transition: all 0.3s ease;
@@ -192,14 +214,7 @@ footer.claro {
   text-align: center;
 }
 
-#mudar-pagina {
-  padding: 10px;
-  border-color: 2px #f0f8ff;
-  display: flex;
-  justify-content: center;
-  font-size: 20px;
-  color: #f0f8ff;
-}
+
 
 /* ⚙️ Botão */
 button {
